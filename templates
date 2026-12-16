@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #60a5fa;
+        }
+
+        p {
+            font-size: 19px;
+            color: #cbd5e1;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <p>I created my first website using Python.</p>
+
+    <button onclick="alert('Hello! Welcome!')">
+        Click Me
+    </button>
+
+</body>
+</html>
